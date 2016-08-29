@@ -1,4 +1,5 @@
 Welcome to the test22.pl wiki!
+
 test22.pl - скрипт для создания файла и добавления информации о пременных веблоджик на сервере (формат добавления: hostname;weblogic.name;param. name; param. value; \n) и очищения файла от лишних строк.
 
 Req.pl - скрипт для изменения данных в файле config.xml параметров Xmx, Xms, XX::PermSize, XX::MaxPermSize.
